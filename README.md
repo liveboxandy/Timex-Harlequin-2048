@@ -2,9 +2,9 @@ This is a Kicad 10 project and was only used to create an ibom to assist in the 
 
 Currently the ibom does NOT include track routing.
 
-![image](./"Timex-Harlequin-2048-Populated.png" "PCB Populated")
+![image](./Timex-Harlequin-2048-Populated.png "PCB Populated")
 
-![image](./"Timex-Harlequin-2048-UnPopulated.png" "PCB UnPopulated")
+![image](./Timex-Harlequin-2048-UnPopulated.png "PCB UnPopulated")
 
 A Timex Harlequin 2048 Issue 1B PCB dated Apr 2022 was used to create this project.
 
