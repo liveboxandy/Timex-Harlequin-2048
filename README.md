@@ -13,21 +13,31 @@ No BOM was included as the BOM from PCBWay should be used.
 J5 & J7 are NOT pin numbered as per the available PDF for an SJ-3525N audio socket. They are numbered and wired as below, the same as the original schematic.
 
 Pin 1 - Gnd
+
 Pin 2 - Ring		Spkr on J6	Audio L on J5
+
 Pin 3 - Ring Switched
+
 Pin 4 - Tip Switched
+
 Pin 5 - Tip		Mic on J6	Audio R on J5
 
 J5A is NOT pin numbered as per the available PDF for a PJ-322 audio socket. It is numbered and wired as below, the same as the original schematic.
+
 Pin 1 - Gnd
+
 Pin 2 - Audio R 
+
 Pin 3 - Comp
+
 Pin 4 - Audio L
+
 Pin 5 - Added as although it is connected to Pin 3 on the component it is NOT connected on PCB so needed it's own pin number.
 
 Schematic Issues.
 
 Net S6 goes to R70, Not R69
+
 Net S5 goes to R69, not R70
 
 KiCAD has numerous issues with this layout, not limited to track spacing, widths, via sizes, keepout, footprint overlaps.
